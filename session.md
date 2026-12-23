@@ -8,3 +8,11 @@
 - Found: proot-distro README uses `proot-distro install ubuntu:24.04` and accepts `arm`; Ubuntu publishes 24.04 armhf base images.
 - Recommended: Ubuntu 24.04 inside Termux via proot-distro, no root or flashing.
 - Not tested on the tablet.
+
+## 2026-12-23, turn 2
+- User: Android was corrupted by a virus; the factory reset did not work.
+- Changed advice: do not install Termux until the system is clean. A reset does not rewrite the system partition.
+- Found: 8082 firmware listings exist only on unofficial mirrors, and file names say MT6580 while spec sheets say MT8321. Not downloaded or verified.
+- Found: mtkclient lists MT8321 with MT6570, and MT6580 separately, so the real chip must be read before flashing.
+- Recommended: isolate, secure accounts, reset from recovery, then reflash stock firmware from a PC after a backup.
+- Open: how the reset failed, and whether a PC is available.
