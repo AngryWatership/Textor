@@ -16,3 +16,10 @@
 - Found: mtkclient lists MT8321 with MT6570, and MT6580 separately, so the real chip must be read before flashing.
 - Recommended: isolate, secure accounts, reset from recovery, then reflash stock firmware from a PC after a backup.
 - Open: how the reset failed, and whether a PC is available.
+
+## 2026-12-23, turn 3
+- User: wants to rewrite the firmware, has a PC, asks whether several firmwares can be tried and whether one failed try makes the tablet unusable.
+- Checked: no computer folder is shared with this session, so the user must run the steps.
+- Answer: a failed try is usually recoverable with a full backup; do not flash firmware for another chip, the preloader, or use Format All.
+- Next: identify the chip and make a full backup with mtkclient (read only). Hardware code 0x6580 = MT6580; 0x321, 0x335 or 0x633 to be read from the tool's output.
+- Nothing flashed; nothing tested on the tablet.
