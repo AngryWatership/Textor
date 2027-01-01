@@ -28,3 +28,8 @@
 - User: has a Windows PC, is using it now, asks whether Claude can interact with the tablet over the cable.
 - Checked: still no computer folder shared with this cloud session, so it cannot reach USB here.
 - Did: requested a local session card for the PC, limited to chip identification and backup (read only).
+- Later (messages from the other session): the first card opened in the cloud, so nothing was done on the PC or tablet. A second card was proposed here, to be started only if it says Local.
+
+## 2027-01-01, turn 5
+- User: the card asks to select the clone folder; asks what that means.
+- Answer: a clone is a copy of the Textor repository on the PC; the tablet job does not need it. Advised dismissing the card and opening a new Local session in an empty folder.
