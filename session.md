@@ -23,3 +23,8 @@
 - Answer: a failed try is usually recoverable with a full backup; do not flash firmware for another chip, the preloader, or use Format All.
 - Next: identify the chip and make a full backup with mtkclient (read only). Hardware code 0x6580 = MT6580; 0x321, 0x335 or 0x633 to be read from the tool's output.
 - Nothing flashed; nothing tested on the tablet.
+
+## 2027-01-01, turn 4
+- User: has a Windows PC, is using it now, asks whether Claude can interact with the tablet over the cable.
+- Checked: still no computer folder shared with this cloud session, so it cannot reach USB here.
+- Did: requested a local session card for the PC, limited to chip identification and backup (read only).
